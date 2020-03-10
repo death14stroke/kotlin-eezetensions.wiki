@@ -2,6 +2,8 @@
 
 ### All Types
 
+| Name | Summary |
+|---|---|
 | (extensions in package com.andruid.magic.eezetensions)
 
 ##### [android.content.Context](../com.andruid.magic.eezetensions/android.content.-context/index.md)

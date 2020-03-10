@@ -1,4 +1,4 @@
-$dokka.format:markdown
+$dokka.format:gfm
 $dokka.linkExtension:md
 $dokka.location:com.andruid.magic.eezetensions$buildSettingsIntent(android.content.Context)com.andruid.magic.eezetensions/android.content.-context/build-settings-intent.md
 $dokka.location:com.andruid.magic.eezetensions$color(android.content.Context, kotlin.Int)com.andruid.magic.eezetensions/android.content.-context/color.md
