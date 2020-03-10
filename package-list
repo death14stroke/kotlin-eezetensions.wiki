@@ -1,0 +1,20 @@
+$dokka.format:markdown
+$dokka.linkExtension:md
+$dokka.location:com.andruid.magic.eezetensions$buildSettingsIntent(android.content.Context)com.andruid.magic.eezetensions/android.content.-context/build-settings-intent.md
+$dokka.location:com.andruid.magic.eezetensions$color(android.content.Context, kotlin.Int)com.andruid.magic.eezetensions/android.content.-context/color.md
+$dokka.location:com.andruid.magic.eezetensions$color(androidx.fragment.app.Fragment, kotlin.Int)com.andruid.magic.eezetensions/androidx.fragment.app.-fragment/color.md
+$dokka.location:com.andruid.magic.eezetensions$drawable(android.content.Context, kotlin.Int)com.andruid.magic.eezetensions/android.content.-context/drawable.md
+$dokka.location:com.andruid.magic.eezetensions$drawable(androidx.fragment.app.Fragment, kotlin.Int)com.andruid.magic.eezetensions/androidx.fragment.app.-fragment/drawable.md
+$dokka.location:com.andruid.magic.eezetensions$getMapsUrl(android.location.Location)com.andruid.magic.eezetensions/android.location.-location/get-maps-url.md
+$dokka.location:com.andruid.magic.eezetensions$getPackageVersion(android.content.Context)com.andruid.magic.eezetensions/android.content.-context/get-package-version.md
+$dokka.location:com.andruid.magic.eezetensions$getUserDeviceName(android.content.Context)com.andruid.magic.eezetensions/android.content.-context/get-user-device-name.md
+$dokka.location:com.andruid.magic.eezetensions$hasInternet(android.content.Context)com.andruid.magic.eezetensions/android.content.-context/has-internet.md
+$dokka.location:com.andruid.magic.eezetensions$hide(android.view.View)com.andruid.magic.eezetensions/android.view.-view/hide.md
+$dokka.location:com.andruid.magic.eezetensions$show(android.view.View)com.andruid.magic.eezetensions/android.view.-view/show.md
+$dokka.location:com.andruid.magic.eezetensions$startFgOrBgService(android.content.Context, android.content.Intent)com.andruid.magic.eezetensions/android.content.-context/start-fg-or-bg-service.md
+$dokka.location:com.andruid.magic.eezetensions$startFgOrBgService(androidx.fragment.app.Fragment, android.content.Intent)com.andruid.magic.eezetensions/androidx.fragment.app.-fragment/start-fg-or-bg-service.md
+$dokka.location:com.andruid.magic.eezetensions$toast(android.content.Context, kotlin.Int, kotlin.Int, kotlin.Boolean)com.andruid.magic.eezetensions/android.content.-context/toast.md
+$dokka.location:com.andruid.magic.eezetensions$toast(android.content.Context, kotlin.String, kotlin.Int, kotlin.Boolean)com.andruid.magic.eezetensions/android.content.-context/toast.md
+$dokka.location:com.andruid.magic.eezetensions$toast(androidx.fragment.app.Fragment, kotlin.Int, kotlin.Int, kotlin.Boolean)com.andruid.magic.eezetensions/androidx.fragment.app.-fragment/toast.md
+$dokka.location:com.andruid.magic.eezetensions$toast(androidx.fragment.app.Fragment, kotlin.String, kotlin.Int, kotlin.Boolean)com.andruid.magic.eezetensions/androidx.fragment.app.-fragment/toast.md
+com.andruid.magic.eezetensions
